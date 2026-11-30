@@ -4,6 +4,8 @@ Padel & Help is the official B2B platform of Zona de Padel. It is not a separate
 
 The public site is [https://padelandhelp.vercel.app/](https://padelandhelp.vercel.app/).
 
+![Padel & Help landing page](assets/readme-preview.jpg)
+
 The page is in English, French and Spanish. Open `?lang=en`, `?lang=fr` or `?lang=es`. The choice is remembered in the browser.
 
 ## Open it locally
